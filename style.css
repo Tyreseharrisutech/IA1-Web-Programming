@@ -1,0 +1,336 @@
+/*
+  Student Name: Tyrese Harris
+  Student ID:   2007009
+  Course:       CIT2011 - Web Programming
+  Assignment:   Individual Assignment 1
+*/
+
+/* colour scheme and font variables */
+:root {
+    --black: #111111;
+    --white: #ffffff;
+    --gray:  #f5f5f5;
+    --mid:   #e0e0e0;
+    --muted: #777777;
+    --accent: #2E74B5;
+    --font-main: 'Segoe UI', Arial, sans-serif;
+    --font-head: Georgia, serif;
+}
+
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--white);
+    color: var(--black);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* element selectors */
+h1, h2, h3 {
+    font-family: var(--font-head);
+    margin-bottom: 12px;
+}
+
+h1 { font-size: 2rem; }
+
+h2 {
+    font-size: 1.5rem;
+    color: var(--accent);
+    border-bottom: 2px solid var(--mid);
+    padding-bottom: 6px;
+    margin-bottom: 18px;
+}
+
+h3 { font-size: 1.1rem; }
+
+p {
+    margin-bottom: 12px;
+    color: #333;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+/* pseudo-class 1 - link hover */
+a:hover {
+    text-decoration: underline;
+    color: var(--black);
+}
+
+ul, ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+}
+
+ul li, ol li {
+    margin-bottom: 6px;
+}
+
+/* header */
+header {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 16px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    font-family: var(--font-head);
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    color: var(--white);
+    text-decoration: none;
+}
+
+.logo:hover {
+    color: var(--mid);
+    text-decoration: none;
+}
+
+/* nav */
+nav {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    padding: 8px 14px;
+    font-size: 0.88rem;
+    border-radius: 3px;
+    /* transition for smooth hover effect */
+    transition: background 0.2s, color 0.2s;
+}
+
+/* pseudo-class 2 - nav hover */
+nav a:hover {
+    background-color: #333;
+    color: var(--white);
+    text-decoration: none;
+}
+
+nav a.active {
+    background-color: var(--accent);
+    color: var(--white);
+}
+
+/* page wrapper */
+.page-wrap {
+    max-width: 960px;
+    margin: 36px auto;
+    padding: 0 18px;
+}
+
+/* sections - padding, margin, borders for all */
+section {
+    margin-bottom: 40px;
+    padding: 28px 24px;
+    border: 1px solid var(--mid);
+    border-radius: 4px;
+    background-color: var(--white);
+}
+
+/* id selector - hero section */
+#hero {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+    background-color: var(--gray);
+    border: none;
+}
+
+#hero img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--accent);
+    flex-shrink: 0;
+    display: block;
+}
+
+#hero h1 {
+    margin-bottom: 4px;
+}
+
+#hero p.tagline {
+    color: var(--muted);
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+/* class selectors */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+    font-size: 0.92rem;
+}
+
+.info-grid span {
+    font-weight: 600;
+    color: var(--black);
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.card {
+    border: 1px solid var(--mid);
+    border-radius: 4px;
+    padding: 16px;
+    background-color: var(--gray);
+}
+
+.card h3 {
+    font-size: 1rem;
+    margin-bottom: 6px;
+    color: var(--accent);
+}
+
+.card p {
+    font-size: 0.87rem;
+    color: #555;
+    margin: 0;
+}
+
+.traits {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.trait-badge {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.83rem;
+}
+
+.quote-block {
+    border-left: 4px solid var(--accent);
+    padding: 14px 20px;
+    background-color: var(--gray);
+    font-style: italic;
+    color: #444;
+    margin: 18px 0;
+    border-radius: 0 4px 4px 0;
+}
+
+.quote-block cite {
+    display: block;
+    margin-top: 8px;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 0.88rem;
+    color: var(--muted);
+}
+
+.resume-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    margin-top: 12px;
+}
+
+.resume-table th {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 9px 12px;
+    text-align: left;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.resume-table td {
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--mid);
+}
+
+.resume-table tr:nth-child(even) td {
+    background-color: var(--gray);
+}
+
+/* button with CSS transition/animation */
+.btn {
+    display: inline-block;
+    padding: 10px 22px;
+    background-color: var(--black);
+    color: var(--white);
+    border-radius: 3px;
+    font-size: 0.88rem;
+    text-decoration: none;
+    transition: background 0.25s, transform 0.15s;
+}
+
+.btn:hover {
+    background-color: var(--accent);
+    color: var(--white);
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+footer {
+    background-color: var(--black);
+    color: #888;
+    text-align: center;
+    padding: 18px;
+    font-size: 0.82rem;
+    margin-top: 20px;
+}
+
+footer a { color: #aaa; }
+footer a:hover { color: var(--white); text-decoration: none; }
+
+.back-top {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.back-top:hover { color: var(--accent); text-decoration: none; }
+
+/* mobile base styles */
+@media (max-width: 599px) {
+    header { padding: 14px 16px; }
+    .card-grid { grid-template-columns: 1fr; }
+    .info-grid { grid-template-columns: 1fr; }
+    nav a { padding: 7px 10px; font-size: 0.82rem; }
+    #hero { flex-direction: column; text-align: center; }
+}
+
+/* min 600px */
+@media (min-width: 600px) {
+    .card-grid { grid-template-columns: 1fr 1fr; }
+    .info-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* min 950px desktop */
+@media (min-width: 950px) {
+    .card-grid { grid-template-columns: repeat(3, 1fr); }
+    .page-wrap { padding: 0 24px; }
+    #hero { flex-wrap: nowrap; }
+}
